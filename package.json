@@ -1,0 +1,29 @@
+{
+  "name": "codegraph-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that indexes a TypeScript/JavaScript codebase into a queryable call graph and dependency graph, using the real TypeScript type checker for symbol resolution",
+  "type": "module",
+  "main": "build/mcpServer.js",
+  "bin": {
+    "codegraph": "build/cli.js"
+  },
+  "files": ["build"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node build/mcpServer.js",
+    "test": "tsx test/graph.test.ts"
+  },
+  "keywords": ["mcp", "code-intelligence", "call-graph", "static-analysis", "typescript", "claude", "devtools"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "typescript": "^6.0.3",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "tsx": "^4.23.0"
+  }
+}
